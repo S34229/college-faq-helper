@@ -25,7 +25,7 @@ def home():
 
 @app.route("/about")
 def about():
-    return "<h1>About</h1><p>This is a simple FAQ helper for college students.</p><p>builts by Josphine.</p>"
+    return "<h1>About</h1><p>This is a simple FAQ helper for college students.</p><p>builts by Swathi.</p>"
 
 
 @app.route("/welcome")
